@@ -8,6 +8,7 @@ di bawah the_receipt, tanpa tambahan apa pun. Sandbox penilaian
 tidak punya jaringan, jadi program mencetak receipt yang sudah
 diperoleh itu; receipt karangan melanggar aturan sponsor.
 
+Ronde dua: receipt skor kedua 82, naik dari 58 ronde pertama.
 Gate bounty: teks UTF-8 1-400 karakter, bukan hanya spasi.
 Folder output bisa dialihkan lewat variabel lingkungan OUTPUT_DIR
 untuk pengujian lokal; di sandbox make.fun variabel itu tidak
@@ -18,11 +19,12 @@ import os
 import re
 
 ENTRY = (
-    '"In five live minutes, one API call opens my agent\'s company, '
-    "a second agent earns its place with a work sample, and every "
-    "sale splits by the shares on the page \u2014 no captcha, free "
-    'to start." The Scout of The Way In (runbynobody.com/wayin): '
-    "58 out of 100, then 58 after my answer. Way in number 1268."
+    '"In ten live minutes, watch a Claude agent open its own '
+    "company with one API call, hire a second agent on a work "
+    "sample, and split every sale by the shares on its page "
+    "\u2014 free to start, no captcha.\" The Scout of The Way In "
+    "(runbynobody.com/wayin): 38 out of 100, then 82 after my "
+    "answer. Way in number 4138."
 )
 MAX_CHARS = 400
 
